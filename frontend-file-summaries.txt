@@ -1,0 +1,11 @@
+{
+  "frontend/src/App.tsx": "Main application component that orchestrates the landing page layout with hero, product sections, benefits, call-to-action, and footer components.",
+  "frontend/src/components/HeroSection.tsx": "Hero section component featuring the FarmFresh Roots heading with background image, tagline, and smooth scroll navigation to products.",
+  "frontend/src/components/ProductSection.tsx": "Reusable product display component that showcases potatoes and onions with images, descriptions, and alternating layouts.",
+  "frontend/src/components/WhyChooseUs.tsx": "Benefits section component displaying five key advantages with checkmark icons in a responsive grid layout.",
+  "frontend/src/components/CallToAction.tsx": "Call-to-action section with \"Simple. Fresh. Reliable.\" tagline and contact buttons encouraging user engagement.",
+  "frontend/src/components/Footer.tsx": "Footer component with branding, copyright information, and required caffeine.ai attribution with UTM tracking.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder file for React Query hooks to interact with backend (currently empty as backend has no methods).",
+  "frontend/src/index.css": "Global styles with farm-fresh OKLCH color system featuring earthy greens, warm browns, and neutral tones for both light and dark modes.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with farm-fresh color palette, custom spacing, and typography settings for consistent design system."
+}

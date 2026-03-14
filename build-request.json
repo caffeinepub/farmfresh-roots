@@ -1,0 +1,156 @@
+{
+  "kind": "build_request",
+  "title": "Create FarmFresh Roots e-commerce landing page",
+  "projectName": "FarmFresh Roots",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a hero section with the heading 'Welcome to FarmFresh Roots 🥔🧅' and the tagline 'Your trusted source for premium quality potatoes and onions – fresh, affordable, and delivered straight to your doorstep.'",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Welcome to FarmFresh Roots 🥔🧅",
+          "Your trusted source for premium quality potatoes and onions – fresh, affordable, and delivered straight to your doorstep."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section displays the FarmFresh Roots heading with emoji",
+        "Tagline is prominently visible below the heading",
+        "Section is visually appealing and serves as the landing page introduction"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Create a product section for Fresh Potatoes (🥔) with the description: 'Handpicked, farm-fresh potatoes perfect for frying, boiling, baking, and curries. Clean, sorted, and packed with care to ensure top quality.'",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "🥔 Fresh Potatoes",
+          "Handpicked, farm-fresh potatoes perfect for frying, boiling, baking, and curries. Clean, sorted, and packed with care to ensure top quality."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Potatoes section includes the emoji and heading",
+        "Full description text is displayed",
+        "Section is visually distinct and easy to read"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create a product section for Quality Onions (🧅) with the description: 'Crisp, flavorful onions ideal for everyday cooking. Carefully selected to give you the best taste and longer shelf life.'",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "🧅 Quality Onions",
+          "Crisp, flavorful onions ideal for everyday cooking. Carefully selected to give you the best taste and longer shelf life."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Onions section includes the emoji and heading",
+        "Full description text is displayed",
+        "Section is visually distinct and easy to read"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Create a 'Why Choose Us?' section with five benefits listed with checkmarks: 'Fresh stock sourced directly from farmers', 'Competitive wholesale & retail prices', 'Bulk orders available', 'Fast and reliable delivery', and 'Clean, quality-checked packaging'.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Why Choose Us?",
+          "✔ Fresh stock sourced directly from farmers",
+          "✔ Competitive wholesale & retail prices",
+          "✔ Bulk orders available",
+          "✔ Fast and reliable delivery",
+          "✔ Clean, quality-checked packaging"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Section heading 'Why Choose Us?' is displayed",
+        "All five benefits are listed with checkmark icons or symbols",
+        "Benefits are presented in an easy-to-scan format"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Create a call-to-action section with the tagline 'Simple. Fresh. Reliable.' and the message 'Order your daily essentials today and enjoy farm-quality potatoes and onions at the best prices.'",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Simple. Fresh. Reliable.",
+          "Order your daily essentials today and enjoy farm-quality potatoes and onions at the best prices."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Tagline 'Simple. Fresh. Reliable.' is prominently displayed",
+        "Order message is clear and actionable",
+        "Section encourages user engagement or contact"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Apply a warm, farm-fresh visual theme throughout the website with earthy tones (greens, browns, and warm neutrals), clear typography for readability, and a clean layout that emphasizes trust and quality. Use spacing and visual hierarchy to create a welcoming, professional e-commerce experience.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Color palette uses earthy, farm-inspired tones",
+        "Typography is clear and easy to read",
+        "Layout feels professional and trustworthy",
+        "Visual style is consistent across all sections"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Render generated hero background image and product images (potatoes and onions) as static assets in frontend/public/assets/generated and display them appropriately in their respective sections.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Generated images are stored in frontend/public/assets/generated",
+        "Hero background image is displayed in the hero section",
+        "Potato and onion product images are displayed in their respective product sections",
+        "Images enhance the visual appeal and professionalism of the site"
+      ]
+    }
+  ],
+  "constraints": [],
+  "nonGoals": [
+    "Shopping cart functionality",
+    "Payment processing",
+    "User authentication",
+    "Order management system",
+    "Inventory tracking",
+    "Admin dashboard"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Farm-fresh hero background with vibrant green fields, earthy tones, and a warm welcoming atmosphere (hero-bg.dim_1920x1080.png)",
+      "High-quality photo-realistic fresh potatoes on a wooden surface with natural lighting (potatoes.dim_800x600.png)",
+      "High-quality photo-realistic fresh onions on a wooden surface with natural lighting (onions.dim_800x600.png)"
+    ],
+    "edits": []
+  }
+}

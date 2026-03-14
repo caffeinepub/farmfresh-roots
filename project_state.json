@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "E-commerce website for FarmFresh Roots - a business selling fresh potatoes and onions with farm-to-doorstep delivery",
+  "architectural_notes": [
+    "Single-page website design with clear sections",
+    "Focus on clean, agricultural/farm aesthetic",
+    "Mobile-responsive layout for customer accessibility"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Farm-fresh hero background with vibrant green fields, earthy tones, and a warm welcoming atmosphere (hero-bg.dim_1920x1080.png)\n- High-quality photo-realistic fresh potatoes on a wooden surface with natural lighting (potatoes.dim_800x600.png)\n- High-quality photo-realistic fresh onions on a wooden surface with natural lighting (onions.dim_800x600.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-hero-section-with-the-heading-welcome-to-farmfresh-roots-and-the-tagline-your-trusted-source-for-premium-quality-potatoes-and-onions-fresh-affordable-and-delivered-straight-to-your-doorstep",
+      "title": "Create a hero section with the heading 'Welcome to FarmFresh Roots 🥔🧅' and the tagline 'Your trusted source for premium quality potatoes and onions – fresh, affordable, and delivered straight to your doorstep.'",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-product-section-for-fresh-potatoes-with-the-description-handpicked-farm-fresh-potatoes-perfect-for-frying-boiling-baking-and-curries-clean-sorted-and-packed-with-care-to-ensure-top-quality",
+      "title": "Create a product section for Fresh Potatoes (🥔) with the description: 'Handpicked, farm-fresh potatoes perfect for frying, boiling, baking, and curries. Clean, sorted, and packed with care to ensure top quality.'",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-product-section-for-quality-onions-with-the-description-crisp-flavorful-onions-ideal-for-everyday-cooking-carefully-selected-to-give-you-the-best-taste-and-longer-shelf-life",
+      "title": "Create a product section for Quality Onions (🧅) with the description: 'Crisp, flavorful onions ideal for everyday cooking. Carefully selected to give you the best taste and longer shelf life.'",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-why-choose-us-section-with-five-benefits-listed-with-checkmarks-fresh-stock-sourced-directly-from-farmers-competitive-wholesale-retail-prices-bulk-orders-available-fast-and-reliable-delivery-and-clean-quality-checked-packaging",
+      "title": "Create a 'Why Choose Us?' section with five benefits listed with checkmarks: 'Fresh stock sourced directly from farmers', 'Competitive wholesale & retail prices', 'Bulk orders available', 'Fast and reliable delivery', and 'Clean, quality-checked packaging'.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-call-to-action-section-with-the-tagline-simple-fresh-reliable-and-the-message-order-your-daily-essentials-today-and-enjoy-farm-quality-potatoes-and-onions-at-the-best-prices",
+      "title": "Create a call-to-action section with the tagline 'Simple. Fresh. Reliable.' and the message 'Order your daily essentials today and enjoy farm-quality potatoes and onions at the best prices.'",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-warm-farm-fresh-visual-theme-throughout-the-website-with-earthy-tones-greens-browns-and-warm-neutrals-clear-typography-for-readability-and-a-clean-layout-that-emphasizes-trust-and-quality-use-spacing-and-visual-hierarchy-to-create-a-welcoming-professional-e-commerce-experience",
+      "title": "Apply a warm, farm-fresh visual theme throughout the website with earthy tones (greens, browns, and warm neutrals), clear typography for readability, and a clean layout that emphasizes trust and quality. Use spacing and visual hierarchy to create a welcoming, professional e-commerce experience.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-generated-hero-background-image-and-product-images-potatoes-and-onions-as-static-assets-in-frontend-public-assets-generated-and-display-them-appropriately-in-their-respective-sections",
+      "title": "Render generated hero background image and product images (potatoes and onions) as static assets in frontend/public/assets/generated and display them appropriately in their respective sections.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Landing page with hero section showcasing FarmFresh Roots branding and value proposition",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Product sections for potatoes and onions with descriptions and quality highlights",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Why Choose Us section highlighting fresh stock, pricing, bulk orders, delivery, and packaging",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Call-to-action for ordering/contacting",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "FarmFresh Roots",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

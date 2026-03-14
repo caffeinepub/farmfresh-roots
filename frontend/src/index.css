@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.75rem;
+        
+        /* Farm-fresh earthy color palette - Light Mode */
+        --background: 0.98 0.01 85;
+        --foreground: 0.25 0.02 60;
+        
+        --card: 1 0 0;
+        --card-foreground: 0.25 0.02 60;
+        
+        --popover: 1 0 0;
+        --popover-foreground: 0.25 0.02 60;
+        
+        /* Warm earthy green as primary */
+        --primary: 0.45 0.12 145;
+        --primary-foreground: 0.98 0.01 85;
+        
+        /* Warm brown as secondary */
+        --secondary: 0.65 0.08 65;
+        --secondary-foreground: 0.98 0.01 85;
+        
+        --muted: 0.92 0.02 85;
+        --muted-foreground: 0.50 0.03 60;
+        
+        --accent: 0.88 0.04 75;
+        --accent-foreground: 0.30 0.02 60;
+        
+        --destructive: 0.55 0.20 25;
+        --destructive-foreground: 0.98 0.01 85;
+        
+        --border: 0.88 0.02 85;
+        --input: 0.88 0.02 85;
+        --ring: 0.45 0.12 145;
+        
+        --chart-1: 0.45 0.12 145;
+        --chart-2: 0.65 0.08 65;
+        --chart-3: 0.70 0.15 45;
+        --chart-4: 0.55 0.10 120;
+        --chart-5: 0.60 0.12 85;
+    }
+
+    .dark {
+        /* Farm-fresh earthy color palette - Dark Mode */
+        --background: 0.18 0.02 60;
+        --foreground: 0.95 0.01 85;
+        
+        --card: 0.22 0.02 60;
+        --card-foreground: 0.95 0.01 85;
+        
+        --popover: 0.22 0.02 60;
+        --popover-foreground: 0.95 0.01 85;
+        
+        /* Lighter earthy green for dark mode */
+        --primary: 0.60 0.14 145;
+        --primary-foreground: 0.18 0.02 60;
+        
+        /* Warm tan for dark mode secondary */
+        --secondary: 0.55 0.08 65;
+        --secondary-foreground: 0.95 0.01 85;
+        
+        --muted: 0.28 0.02 60;
+        --muted-foreground: 0.70 0.02 85;
+        
+        --accent: 0.35 0.03 75;
+        --accent-foreground: 0.95 0.01 85;
+        
+        --destructive: 0.60 0.22 25;
+        --destructive-foreground: 0.95 0.01 85;
+        
+        --border: 0.30 0.02 60;
+        --input: 0.30 0.02 60;
+        --ring: 0.60 0.14 145;
+        
+        --chart-1: 0.60 0.14 145;
+        --chart-2: 0.55 0.08 65;
+        --chart-3: 0.70 0.15 45;
+        --chart-4: 0.65 0.12 120;
+        --chart-5: 0.68 0.12 85;
+    }
+
+    * {
+        @apply border-border;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+        font-feature-settings: "rlig" 1, "calt" 1;
+    }
+    
+    h1, h2, h3, h4, h5, h6 {
+        @apply font-bold;
+        letter-spacing: -0.02em;
+    }
+    
+    p {
+        @apply leading-relaxed;
+    }
+}
+
+@layer utilities {
+    .text-balance {
+        text-wrap: balance;
+    }
+}
